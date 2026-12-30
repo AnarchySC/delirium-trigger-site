@@ -33,6 +33,8 @@ IN_IT = ["2v2 rounds, one life each, first team to six", "5v5 team deathmatch, f
  "Six arenas: Ammertad Commons, Proctaevan Sky Garden, Slovvtown, Pilgrim 3, Zergumott Cruises and Meteor Core", "A full soundtrack, Chrome Addled Brain by Minerva"]
 # His roadmap (2026-12-30: "Kill streaks, career mode with videos"). Add a line to PLANNED for each new thing.
 PLANNED = ["Kill streaks", "Career mode, with videos"]
+# From his Kickstarter page (story + rewards). No prices, dates or merch here until it is launched.
+FUNDED = ["Cutscenes that tell the story", "Characters redone by artists", "New art", "New sound effects", "1 of 1 gun skins for backers", "Backers in the credits"]
 MILESTONES = ["Steam page", "Kickstarter", "Release in 2027"]
 LOGS = [("2026-12-27", "Delirium Trigger Devlog 13: Four Cuts of a Teaser", "2026/12/delirium-trigger-devlog-13-four-cuts-of-a-teaser"), ("2026-12-27", "Delirium Trigger Devlog 12: Light Through the Hole in the Roof", "2026/12/delirium-trigger-devlog-12-light-through-the-hole-in-the-roof"),
  ("2026-12-27", "Delirium Trigger Devlog 11: Walk Every Map and Tell Me What's Wrong", "2026/12/delirium-trigger-devlog-11-walk-every-map-and-tell-me-whats-wrong"), ("2026-11-13", "Gunkhana Devlog 10: The Game Is a Tape", "2026/11/gunkhana-devlog-10-the-game-is-a-tape"),
@@ -114,6 +116,7 @@ body = f'''<body>
 <section class="box"><div class="wrap"><h2>What's in it</h2><ul>{"".join(f"<li>{e(x)}</li>" for x in IN_IT)}</ul></div></section>
 <section class="road" id="roadmap"><div class="wrap"><h2>Roadmap</h2>
 <div class="lanes"><div><h3>Going into the game</h3><ul>{"".join(f"<li>{e(x)}</li>" for x in PLANNED)}</ul></div>
+<div><h3>What the Kickstarter pays for</h3><ul>{"".join(f"<li>{e(x)}</li>" for x in FUNDED)}</ul></div>
 <div><h3>On the way to release</h3><ol>{"".join(f"<li>{e(x)}</li>" for x in MILESTONES)}</ol></div></div>
 </div></section>
 <section class="album" id="soundtrack">
