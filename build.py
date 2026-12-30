@@ -31,6 +31,9 @@ FIGHTERS = [("Hauler", "Came here to build a city. Didn't have his ID on him, so
 IN_IT = ["2v2 rounds, one life each, first team to six", "5v5 team deathmatch, first to 100, if 2v2 is too quiet for you", "Gold Rush: fill your mine cart before they fill theirs. Shooting their miners helps",
  "Ranked mode, so you can see how you stack up", "Host your own matches, locally or online", "Bots that climb, miss their shots and forget where you went", "43 guns and 59 gun skins",
  "Six arenas: Ammertad Commons, Proctaevan Sky Garden, Slovvtown, Pilgrim 3, Zergumott Cruises and Meteor Core", "A full soundtrack, Chrome Addled Brain by Minerva"]
+# His roadmap (2026-12-30: "Kill streaks, career mode with videos"). Add a line to PLANNED for each new thing.
+PLANNED = ["Kill streaks", "Career mode, with videos"]
+MILESTONES = ["Steam page", "Kickstarter", "Release in 2027"]
 LOGS = [("2026-12-27", "Delirium Trigger Devlog 13: Four Cuts of a Teaser", "2026/12/delirium-trigger-devlog-13-four-cuts-of-a-teaser"), ("2026-12-27", "Delirium Trigger Devlog 12: Light Through the Hole in the Roof", "2026/12/delirium-trigger-devlog-12-light-through-the-hole-in-the-roof"),
  ("2026-12-27", "Delirium Trigger Devlog 11: Walk Every Map and Tell Me What's Wrong", "2026/12/delirium-trigger-devlog-11-walk-every-map-and-tell-me-whats-wrong"), ("2026-11-13", "Gunkhana Devlog 10: The Game Is a Tape", "2026/11/gunkhana-devlog-10-the-game-is-a-tape"),
  ("2026-11-06", "Gunkhana Devlog 09: Something's Off and I Can't Name It", "2026/11/gunkhana-devlog-09-somethings-off-and-i-cant-name-it")]
@@ -58,7 +61,7 @@ head = f'''<!DOCTYPE html>
 body = f'''<body>
 <header><div class="wrap">
 <a href="#top"><img src="/img/logo-line.webp" alt="Delirium Trigger" width="640" height="74"></a>
-<nav><a href="#trailer">Trailer</a><a href="#game">The game</a><a href="#world">The world</a><a href="#fighters">Fighters</a><a href="#soundtrack">Soundtrack</a><a href="#devlogs">Devlogs</a></nav>
+<nav><a href="#trailer">Trailer</a><a href="#game">The game</a><a href="#world">The world</a><a href="#fighters">Fighters</a><a href="#roadmap">Roadmap</a><a href="#soundtrack">Soundtrack</a><a href="#devlogs">Devlogs</a></nav>
 <a class="btn" href="#updates"><span>Sign up</span></a>
 </div></header>
 <main id="top">
@@ -109,6 +112,10 @@ body = f'''<body>
 </div></section>
 <div class="stripes"></div>
 <section class="box"><div class="wrap"><h2>What's in it</h2><ul>{"".join(f"<li>{e(x)}</li>" for x in IN_IT)}</ul></div></section>
+<section class="road" id="roadmap"><div class="wrap"><h2>Roadmap</h2>
+<div class="lanes"><div><h3>Going into the game</h3><ul>{"".join(f"<li>{e(x)}</li>" for x in PLANNED)}</ul></div>
+<div><h3>On the way to release</h3><ol>{"".join(f"<li>{e(x)}</li>" for x in MILESTONES)}</ol></div></div>
+</div></section>
 <section class="album" id="soundtrack">
 <picture><source media="(max-width:760px)" srcset="/img/album-m.webp"><img src="/img/album.webp" alt="Introducing Minerva: Chrome Addled Brain. The official Delirium Trigger soundtrack." width="1800" height="600" loading="lazy"></picture>
 <div class="wrap"><div><h2>Chrome Addled Brain by Minerva</h2><p>The official soundtrack, out now. 9 tracks, 41 minutes, metal.</p></div>
