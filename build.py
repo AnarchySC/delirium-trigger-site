@@ -32,7 +32,7 @@ IN_IT = ["2v2 rounds, one life each, first team to six", "5v5 team deathmatch, f
  "Ranked mode, so you can see how you stack up", "Host your own matches, locally or online", "Bots that climb, miss their shots and forget where you went", "43 guns and 59 gun skins",
  "Six arenas: Ammertad Commons, Proctaevan Sky Garden, Slovvtown, Pilgrim 3, Zergumott Cruises and Meteor Core", "A full soundtrack, Chrome Addled Brain by Minerva"]
 # His roadmap (2026-12-30: "Kill streaks, career mode with videos"). Add a line to PLANNED for each new thing.
-PLANNED = ["Kill streaks", "Career mode, with videos"]
+PLANNED = ["Kill streaks", "Career mode, with videos", "Character facial expressions"]
 # From his Kickstarter page (story + rewards). No prices, dates or merch here until it is launched.
 FUNDED = ["Cutscenes that tell the story", "Characters redone by artists", "New art", "New sound effects", "1 of 1 gun skins for backers", "Backers in the credits"]
 MILESTONES = ["Steam page", "Kickstarter", "Release in 2027"]
